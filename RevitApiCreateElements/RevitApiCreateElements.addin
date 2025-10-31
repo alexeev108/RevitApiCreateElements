@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Users\alex206\Desktop\RevitAPI\RevitApiCreateElements\RevitApiCreateElements.dll"</Assembly>		
+		<AddInId>764BF027-EB2F-4AC7-A05B-C2D52A74630C</AddInId>		
+		<FullClassName>RevitApiCreateElements.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Создание элементов</Text>
+	</AddIn>
+</RevitAddIns>
